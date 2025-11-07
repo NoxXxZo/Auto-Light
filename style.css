@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background: #121212;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.screen {
+  display: none;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  background: #1e1e1e;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.screen.active {
+  display: block;
+}
+
+input {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  background: #2979ff;
+  color: white;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #5393ff;
+}
+
+.logout {
+  background: #ff3b30;
+}
+
+#login-error {
+  color: #ff5252;
+  margin-top: 10px;
+}

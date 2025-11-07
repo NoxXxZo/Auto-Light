@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Control LED Firebase</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Pantalla de Login -->
+    <div id="login-screen" class="screen active">
+      <h2>Iniciar Sesión</h2>
+      <input type="email" id="email" placeholder="Correo" />
+      <input type="password" id="password" placeholder="Contraseña" />
+      <button id="login-btn">Ingresar</button>
+      <p id="login-error"></p>
+    </div>
+
+    <!-- Pantalla de Control -->
+    <div id="control-screen" class="screen">
+      <h2>💡 Control del LED</h2>
+      <button id="toggle-led">Cargando...</button>
+      <p id="led-status"></p>
+      <button id="logout-btn" class="logout">Cerrar sesión</button>
+    </div>
+  </body>
+</html>
